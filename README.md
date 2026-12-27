@@ -1,5 +1,5 @@
 # VIVA CALIF – Sales & Customer Behaviour Analytics Dashboard
-![VIVA CALIF Dashboard](Viva-Calif-Sales-Analytics-Dashboard)
+![VIVA CALIF Dashboard](Viva-Calif-Sales-Analytics-Dashboard.png)
 ## Project Overview
 
 The VIVA CALIF Sales Analytics Dashboard is an interactive business intelligence solution developed using Microsoft Power BI. The dashboard provides insights into sales performance, customer purchasing behaviour, product popularity, geographical distribution, shipping efficiency, and customer satisfaction.
